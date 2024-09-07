@@ -1,0 +1,1 @@
+Now Retd. and staying in Jawaharnagar locality of Sriganganagar
